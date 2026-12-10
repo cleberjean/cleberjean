@@ -1,6 +1,6 @@
 # Hi, I'm Cleber 👋
 
-I write low-level code in Assembly for DOS, x86 processors and vintage computers.
+I write low-level code in Assembly for DOS, x86 processors and vintage computers and microcontrolers like Arduino, PIC, ESP32 and ATmel.
 
 ## Highlights
 - [UniCore](https://github.com/cleberjean/UniCore): Puts extra CPU cores (APs) to sleep ("turn-off") in real-mode DOS, leaving only BSP active.
