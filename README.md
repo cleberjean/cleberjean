@@ -10,7 +10,7 @@ I write low-level Assembly code for DOS, x86 and Z80 processors and vintage comp
 - [CPUFreq](https://github.com/cleberjean/CPUFreq): Intel CPU frequency info.
 
 ## 🐧 Linux
-- [BMP085 reader](https://github.com/cleberjean/linux): Reads temperature and pressure from a sensor Bosh BMP080 connected to the VGA port.
+- [BMP085 reader](https://github.com/cleberjean/linux): Reads temperature and pressure from a sensor Bosh BMP085 connected to the VGA port.
 
 ## 🕹️ Sinclair ZX81
 - [LFSR-ZX81](https://github.com/cleberjean/LFSR-ZX81): LFSR-based screen effect for the ZX81 and its clones.
